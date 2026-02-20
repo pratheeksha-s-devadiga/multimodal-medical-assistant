@@ -1,0 +1,16 @@
+gradio
+torch
+transformers
+gtts
+openai
+pillow
+requests
+numpy
+soundfile
+pydub
+SpeechRecognition
+groq
+elevenlabs
+playsound
+
+
